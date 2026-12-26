@@ -1,0 +1,10 @@
+{
+  "iterations": 400,
+  "depth": 10,
+  "learning_rate": 0.05090305516337991,
+  "l2_leaf_reg": 7.846651431228471,
+  "subsample": 0.8966351882938336,
+  "loss_function": "MAE",
+  "random_seed": 42,
+  "verbose": false
+}

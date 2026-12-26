@@ -1,0 +1,41 @@
+╔══ GEOSTORMGPT FORECAST ══╗
+  Horizon: +6 hours
+  Predicted Kp Index : 6.3
+  Storm Category     : G2 (Moderate)
+  Predicted Dst      : -74 nT
+  Storm Probability  : 70%
+
+  INFRASTRUCTURE RISK:
+    NavIC GPS         : Moderate
+    Satellites        : Moderate
+    Power Grid        : Low
+    Aviation Comms    : Moderate
+
+  PRIMARY DRIVING FACTORS:
+    • Bz South Hours
+    • Ey
+    • Bz 6H Min
+
+  Source: Aditya-L1 MAG + NASA OMNI | Model: GeoStormGPT TFT
+╚══════════════════════════════════╝
+
+╔══ GEOSTORMGPT FORECAST ══╗
+  Horizon: +12 hours
+  Predicted Kp Index : 6.3
+  Storm Category     : G2 (Moderate)
+  Predicted Dst      : -74 nT
+  Storm Probability  : 70%
+
+  INFRASTRUCTURE RISK:
+    NavIC GPS         : Moderate
+    Satellites        : Moderate
+    Power Grid        : Low
+    Aviation Comms    : Moderate
+
+  PRIMARY DRIVING FACTORS:
+    • Bz South Hours
+    • Ey
+    • Bz 6H Min
+
+  Source: Aditya-L1 MAG + NASA OMNI | Model: GeoStormGPT TFT
+╚══════════════════════════════════╝

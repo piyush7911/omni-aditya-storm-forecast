@@ -1,0 +1,26 @@
+{
+  "Kp_h6": {
+    "PICP_raw": 0.759,
+    "MPIW_raw": 1.486,
+    "PICP_conformal": 0.77,
+    "MPIW_conformal": 1.513
+  },
+  "Kp_h12": {
+    "PICP_raw": 0.712,
+    "MPIW_raw": 1.446,
+    "PICP_conformal": 0.769,
+    "MPIW_conformal": 1.601
+  },
+  "Dst_h6": {
+    "PICP_raw": 0.707,
+    "MPIW_raw": 16.998,
+    "PICP_conformal": 0.809,
+    "MPIW_conformal": 19.963
+  },
+  "Dst_h12": {
+    "PICP_raw": 0.674,
+    "MPIW_raw": 20.067,
+    "PICP_conformal": 0.802,
+    "MPIW_conformal": 24.311
+  }
+}

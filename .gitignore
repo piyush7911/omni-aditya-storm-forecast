@@ -1,0 +1,44 @@
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Logs & Training Scratch
+*.log
+catboost_info/
+
+# Datasets (raw & processed)
+data/
+
+# Large Trained Model Binaries (keep JSON/CSV summaries & plots)
+outputs/models/*.pkl
+outputs/models_aditya/*.pkl
+
+# Excluded by Project Scope (Dashboard, Paper Sources, Diagram/Plot Helpers & Draft Docs)
+dashboard/
+paper/
+make_architecture.py
+plot_forecast.py
+outputs/plots/architecture_data.png
+outputs/plots/architecture_model.png
+DATA_REQUIREMENTS_FOR_PUBLICATION.md
+EXPLAIN.md
+GeoStormGPT_Research_Plan.md
+RESULTS.md
+
+# LaTeX Build Artifacts
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
